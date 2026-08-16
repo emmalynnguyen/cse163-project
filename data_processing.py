@@ -24,7 +24,7 @@ def load_and_merge():
 
     product_jobs = postings[
         postings["title"].str.contains(
-            "Product|UW|Design|PM", case=False, na=False
+            "Product|UX|Design|PM", case=False, na=False
         )
     ]
     internships = product_jobs[
