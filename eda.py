@@ -5,9 +5,8 @@ Part 2 - Exploratory Data Analysis
 
 This file does exploratory data analysis on job postings,
 companies, and employees using kaggle datasets.
-This file ises the pandas and matplotlib libraries
+This file uses the pandas and matplotlib libraries
 to find trends and patterns of the data.
-
 """
 
 import pandas as pd
