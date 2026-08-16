@@ -26,7 +26,7 @@ def label_company_size(size):
     """
     if pd.isna(size):
         return None
-    if size < 3:
+    if size <= 3:
         return 0
     elif size >= 5:
         return 1
